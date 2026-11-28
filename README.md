@@ -26,24 +26,36 @@
 
 <h3 align="center">Tech Stack</h3>
 
-<div align="center">
-  <p>
-    <sub><strong>Languages &amp; Markup</strong></sub><br />
-    <img src="https://skillicons.dev/icons?i=py,cpp,java,php,js,html,css" alt="Languages and Markup" />
-  </p>
-  <p>
-    <sub><strong>Frameworks &amp; Libraries</strong></sub><br />
-    <img src="https://skillicons.dev/icons?i=laravel,react,tailwind" alt="Frameworks and Libraries" />
-  </p>
-  <p>
-    <sub><strong>Databases</strong></sub><br />
-    <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
-  </p>
-  <p>
-    <sub><strong>Tools &amp; Design</strong></sub><br />
-    <img src="https://skillicons.dev/icons?i=git,vscode,figma" alt="Tools and Design" />
-  </p>
-</div>
+<table align="center">
+  <tr>
+    <td colspan="3" align="center">
+      <p align="center">
+        <sub><strong>Languages &amp; Markup</strong></sub><br />
+        <img src="https://skillicons.dev/icons?i=py,cpp,java,php,js,html,css" alt="Languages and Markup" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="280" align="center" valign="top">
+      <p align="center">
+        <sub><strong>Frameworks &amp; Libraries</strong></sub><br />
+        <img src="https://skillicons.dev/icons?i=laravel,react,tailwind" alt="Frameworks and Libraries" />
+      </p>
+    </td>
+    <td width="280" align="center" valign="top">
+      <p align="center">
+        <sub><strong>Databases</strong></sub><br />
+        <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
+      </p>
+    </td>
+    <td width="280" align="center" valign="top">
+      <p align="center">
+        <sub><strong>Tools &amp; Design</strong></sub><br />
+        <img src="https://skillicons.dev/icons?i=git,vscode,figma" alt="Tools and Design" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
