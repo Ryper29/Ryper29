@@ -13,24 +13,13 @@
 <h3 align="center">About Me</h3>
 
 <div align="center">
-  <table align="center">
-    <tr>
-      <td width="350" align="center" valign="top">
-        <p><strong>Focus</strong></p>
-        <p>
-          Currently studying <strong>Informatics Engineering</strong>.<br />
-          Love exploring <strong>new tech, AI, and software development</strong>.
-        </p>
-      </td>
-      <td width="350" align="center" valign="top">
-        <p><strong>Mindset</strong></p>
-        <p>
-          <strong>Goal:</strong> Anything that can make me happy.<br />
-          <strong>Hobby:</strong> Learning something new.
-        </p>
-      </td>
-    </tr>
-  </table>
+  <p>
+    Currently studying <strong>Informatics Engineering</strong>.<br />
+    Love exploring <strong>new tech, AI, and software development</strong>.
+  </p>
+  <p>
+    <strong>Goal:</strong> Anything that can make me happy &nbsp;·&nbsp; <strong>Hobby:</strong> Learning something new
+  </p>
 </div>
 
 <br />
@@ -38,28 +27,22 @@
 <h3 align="center">Tech Stack</h3>
 
 <div align="center">
-  <table align="center">
-    <tr>
-      <td colspan="3" align="center">
-        <p><strong>Languages &amp; Markup</strong></p>
-        <img src="https://skillicons.dev/icons?i=py,cpp,java,php,js,html,css" alt="Languages and Markup" />
-      </td>
-    </tr>
-    <tr>
-      <td width="234" align="center" valign="top">
-        <p><strong>Frameworks &amp; Libraries</strong></p>
-        <img src="https://skillicons.dev/icons?i=laravel,react,tailwind" alt="Frameworks and Libraries" />
-      </td>
-      <td width="234" align="center" valign="top">
-        <p><strong>Databases</strong></p>
-        <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
-      </td>
-      <td width="234" align="center" valign="top">
-        <p><strong>Tools &amp; Design</strong></p>
-        <img src="https://skillicons.dev/icons?i=git,vscode,figma" alt="Tools and Design" />
-      </td>
-    </tr>
-  </table>
+  <p>
+    <sub><strong>Languages &amp; Markup</strong></sub><br />
+    <img src="https://skillicons.dev/icons?i=py,cpp,java,php,js,html,css" alt="Languages and Markup" />
+  </p>
+  <p>
+    <sub><strong>Frameworks &amp; Libraries</strong></sub><br />
+    <img src="https://skillicons.dev/icons?i=laravel,react,tailwind" alt="Frameworks and Libraries" />
+  </p>
+  <p>
+    <sub><strong>Databases</strong></sub><br />
+    <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
+  </p>
+  <p>
+    <sub><strong>Tools &amp; Design</strong></sub><br />
+    <img src="https://skillicons.dev/icons?i=git,vscode,figma" alt="Tools and Design" />
+  </p>
 </div>
 
 <br />
