@@ -52,10 +52,9 @@
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ryper29&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryper29&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=Ryper29&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com?user=Ryper29&theme=transparent&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ryper29&theme=github-compact&hide_border=true&area=true" alt="Activity Graph" />
 </p>
