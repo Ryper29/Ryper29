@@ -1,55 +1,88 @@
-<h1 align="center">WELCOME!!</h1>
+<div align="center">
+
+<h1>WELCOME!!</h1>
+
+<p>
+  <strong>Tech Enthusiast</strong> · <strong>Informatics Engineering Student</strong> · <strong>Lifelong Learner</strong>
+</p>
+
+</div>
+
+<br />
+
+<h3 align="center">About Me</h3>
+
+<table width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <p><strong>Focus</strong></p>
+      <ul>
+        <li>Currently studying <strong>Informatics Engineering</strong>.</li>
+        <li>Love exploring <strong>new tech, AI, and software development</strong>.</li>
+      </ul>
+    </td>
+    <td width="45%" valign="top">
+      <p><strong>Mindset</strong></p>
+      <ul>
+        <li><strong>Goal:</strong> Anything that can make other people happy.</li>
+        <li><strong>Hobby:</strong> Learning something new.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<h3 align="center">Tech Stack</h3>
+
+<table width="100%">
+  <tr>
+    <td colspan="3" align="center">
+      <p><strong>Languages &amp; Markup</strong></p>
+      <img src="https://skillicons.dev/icons?i=py,cpp,java,php,js,html,css" alt="Languages and Markup" />
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <p><strong>Frameworks &amp; Libraries</strong></p>
+      <img src="https://skillicons.dev/icons?i=laravel,react,tailwind" alt="Frameworks and Libraries" />
+    </td>
+    <td width="34%" align="center" valign="top">
+      <p><strong>Databases</strong></p>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <p><strong>Tools &amp; Design</strong></p>
+      <img src="https://skillicons.dev/icons?i=git,vscode,figma" alt="Tools and Design" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<h3 align="center">Connect with Me</h3>
 
 <p align="center">
-  🚀 Tech Enthusiast | 🎓 Informatics Engineering Student | 🌱 Lifelong Learner
+  <a href="https://rifki-portfolio-phi.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/rifki-yudika-perdana">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/rifki.y.p">
+    <img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.tiktok.com/@rifki.y.p">
+    <img src="https://img.shields.io/badge/TikTok-161B22?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="mailto:rifkirifki718@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </p>
 
----
+<br />
 
-### 🌟 About Me  
-- 🎓 Currently studying **Informatics Engineering**.
-- 💻 Love exploring **new tech, AI, and software development**.  
-- 🎯 Goal: Anything that can make other people happy.
-- ✨ My hobby is learning something new.
-
----
-
-### 🔧 Tech Stack
-
-**Languages & Markup**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,php,js,html,css" alt="Languages" />
-</p>
-
-**Frameworks & Libraries**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,react,tailwind" alt="Frameworks" />
-</p>
-
-**Databases**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
-</p>
-
-**Tools & Design**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,vscode,figma" alt="Tools" />
-</p>
-
----
-
-### 🌍 Connect with Me
-<p align="left">
-  <a href="https://rifki-portfolio-phi.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/rifki-yudika-perdana"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/rifki.y.p"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@rifki.y.p"><img src="https://cdn.simpleicons.org/tiktok/FE2C55" height="40" alt="TikTok" /></a>
-  <a href="mailto:rifkirifki718@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
-</p>
-
----
-
-### 📊 GitHub Stats
+<h3 align="center">GitHub Stats</h3>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ryper29&theme=github_dark" alt="GitHub Profile Details" />
