@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>WELCOME!!</h1>
+<h1>WELCOME!</h1>
 
 <p>
   <strong>Tech Enthusiast</strong> · <strong>Informatics Engineering Student</strong> · <strong>Lifelong Learner</strong>
